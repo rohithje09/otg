@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTG Business Labs Pvt. Ltd. — Coming Soon</title>
+    <meta name="description"
+        content="OTG Business Labs Private Limited — Premium gym wear and athletic clothing. Our website is under construction.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #ffffff;
+            --bg-soft: #f7f9fc;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f0f4fa;
+            --border: #e2e8f0;
+            --border-light: #edf2f7;
+            --blue: #1a56db;
+            --blue-light: #3b82f6;
+            --blue-dark: #1e3a8a;
+            --blue-soft: #dbeafe;
+            --blue-muted: #eff6ff;
+            --navy: #0f172a;
+            --text: #0f172a;
+            --text-soft: #334155;
+            --text-muted: #94a3b8;
+            --text-light: #64748b;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* Top accent bar */
+        .top-accent {
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--blue-dark), var(--blue), var(--blue-light));
+        }
+
+        /* Nav */
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 2rem;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo-mark {
+            width: 46px;
+            height: 46px;
+            background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 1px;
+            box-shadow: 0 2px 8px rgba(26, 86, 219, 0.25);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text .name {
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--navy);
+        }
+
+        .logo-text .tagline {
+            font-size: 0.6rem;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-top: 2px;
+            font-weight: 500;
+        }
+
+        /* Hero */
+        .hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 3rem 2rem 4rem;
+            position: relative;
+            background: var(--bg);
+        }
+
+        /* Subtle radial bg */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 800px;
+            height: 800px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.06) 0%, transparent 65%);
+            pointer-events: none;
+        }
+
+        .construction-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 0.55rem 1.4rem;
+            border: 1px solid var(--blue-soft);
+            border-radius: 50px;
+            margin-bottom: 2.5rem;
+            background: var(--blue-muted);
+            animation: fadeIn 0.8s ease-out 0.2s both;
+        }
+
+        .construction-label .pulse {
+            width: 7px;
+            height: 7px;
+            background: var(--blue);
+            border-radius: 50%;
+            animation: pulse 2.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                box-shadow: 0 0 0 0 rgba(26, 86, 219, 0.35);
+            }
+
+            50% {
+                opacity: 0.6;
+                box-shadow: 0 0 0 7px rgba(26, 86, 219, 0);
+            }
+        }
+
+        .construction-label span {
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--blue);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.4rem, 5.5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--navy);
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.5px;
+            animation: fadeIn 0.8s ease-out 0.4s both;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--blue);
+        }
+
+        .hero .subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            line-height: 1.9;
+            color: var(--text-light);
+            max-width: 520px;
+            font-weight: 400;
+            animation: fadeIn 0.8s ease-out 0.6s both;
+        }
+
+        .hero .subtitle strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        /* Separator */
+        .sep {
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--blue), var(--blue-light));
+            margin: 2.5rem auto;
+            border-radius: 3px;
+            animation: fadeIn 0.8s ease-out 0.8s both;
+        }
+
+        /* Info Cards */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.2rem;
+            max-width: 720px;
+            width: 100%;
+            margin: 0 auto 3rem;
+            animation: fadeIn 0.8s ease-out 1s both;
+        }
+
+        .info-card {
+            padding: 2rem 1.4rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            border-color: var(--blue-light);
+            box-shadow: 0 8px 30px rgba(26, 86, 219, 0.08);
+            transform: translateY(-3px);
+        }
+
+        .info-card .icon {
+            width: 44px;
+            height: 44px;
+            margin: 0 auto 1rem;
+            background: var(--blue-muted);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .info-card .icon svg {
+            width: 20px;
+            height: 20px;
+            stroke: var(--blue);
+        }
+
+        .info-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--navy);
+            margin-bottom: 0.5rem;
+        }
+
+        .info-card p {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Contact */
+        .contact-bar {
+            max-width: 720px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.8rem 2rem;
+            background: var(--bg-soft);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            animation: fadeIn 0.8s ease-out 1.2s both;
+        }
+
+        .contact-bar p {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .contact-bar a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.75rem 1.8rem;
+            background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            border: none;
+            box-shadow: 0 2px 10px rgba(26, 86, 219, 0.2);
+        }
+
+        .contact-bar a:hover {
+            box-shadow: 0 4px 20px rgba(26, 86, 219, 0.35);
+            transform: translateY(-1px);
+        }
+
+        .contact-bar a svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2.5rem 2rem 2rem;
+            border-top: 1px solid var(--border-light);
+        }
+
+        footer .legal {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+            }
+
+            .info-card {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                text-align: left;
+                padding: 1.4rem;
+            }
+
+            .info-card .icon {
+                margin: 0;
+                flex-shrink: 0;
+            }
+
+            .contact-bar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                padding: 1.5rem;
+            }
+
+            .hero {
+                padding: 2rem 1.5rem 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top-accent"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-logo">
+            <div class="logo-mark">OTG</div>
+            <div class="logo-text">
+                <span class="name">OTG Business Labs</span>
+                <span class="tagline">Private Limited</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="construction-label">
+            <div class="pulse"></div>
+            <span>Under Construction</span>
+        </div>
+
+        <h1>We're Building<br>Something <em>Exceptional</em></h1>
+
+        <p class="subtitle">
+            <strong>OTG Business Labs Private Limited</strong> is a premium athletic
+            and gym wear company — designing performance-driven clothing that empowers
+            you to train harder, look sharper, and feel unstoppable.
+        </p>
+
+        <div class="sep"></div>
+
+        <!-- Info Grid -->
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3>Performance</h3>
+                    <p>Engineered fabrics for maximum comfort during intense workouts</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.746 3.746 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3>Quality</h3>
+                    <p>Premium materials built to endure your toughest training sessions</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3>Style</h3>
+                    <p>Modern athletic designs that transition from gym to street</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="contact-bar">
+            <p>Interested in partnerships or inquiries?</p>
+            <a href="mailto:contact@otglabs.com">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                </svg>
+                Contact Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p class="legal">&copy; 2026 OTG Business Labs Private Limited &middot; All Rights Reserved</p>
+    </footer>
+</body>
+
+</html>
